@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1b2d6ff60f64f210ccff40d530d1b2d7" label="Unit" max_length="40" name="x_1842801_traini_0_unit" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element choice="1" label="choice" max_length="40" name="choice" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Programmatic" sequence="0" value="programmatic"/>
+                <element inactive_on_update="false" label="Declarative" sequence="1" value="declarative"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f649e3ac0ff8f210ccff40d530d1b2da" label="Topic" max_length="40" name="x_1842801_traini_0_topic" type="collection">
+        <element label="Name" max_length="40" name="name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Topic body" max_length="40" name="topic_body" type="string"/>
+        <element label="Unit" max_length="32" name="unit" reference="x_1842801_traini_0_unit" type="reference"/>
+        <index name="index">
+            <element name="unit"/>
+        </index>
+    </element>
+</database>

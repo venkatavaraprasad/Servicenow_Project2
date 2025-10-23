@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-10-22 06:16:50</sys_created_on>
+        <sys_id>0faaa7200f3cf210ccff40d530d1b22a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.x_1842801_traini_0.Content manger</sys_name>
+        <sys_package display_value="Training Content Management" source="x_1842801_traini_0">5e9b2f760f64f210ccff40d530d1b2fe</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Training Content Management">5e9b2f760f64f210ccff40d530d1b2fe</sys_scope>
+        <sys_security_acl display_value="x_1842801_traini_0_unit">e79a27200f3cf210ccff40d530d1b2f6</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_0faaa7200f3cf210ccff40d530d1b22a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-10-22 06:16:50</sys_updated_on>
+        <sys_user_role display_value="x_1842801_traini_0.Content manger" name="x_1842801_traini_0.Content manger">f92ae7ec0ff8f210ccff40d530d1b2f7</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
